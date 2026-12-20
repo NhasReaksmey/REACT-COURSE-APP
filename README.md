@@ -1,5 +1,16 @@
 # React + Vite
 
+## Google sign-in setup
+
+Google sign-in uses Firebase Authentication. To enable it:
+
+1. Create a Firebase project and register a web app.
+2. In Firebase Console, enable **Authentication → Sign-in method → Google** and add your local and production domains to **Authorized domains**.
+3. Copy `.env.example` to `.env` and fill in the web app's API key, auth domain, project ID, and app ID.
+4. Restart the Vite development server.
+
+The Firebase web configuration is public client configuration, not a service-account credential. Never put a service-account private key in this app.
+
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:
